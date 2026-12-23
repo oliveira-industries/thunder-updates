@@ -1,6 +1,6 @@
 {
- "versao": "4.1.4",
+ "versao": "4.1.5",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "ad1bc539f332239ca36b80769cb59b56286af57bfd2f017a3a9145c2e3b69c16",
- "notas": "THUNDER 4.1.4: cérebro rápido de verdade (responde em segundos), ack falado na hora, botão de parar a música consertado e ele te ouve durante a música: fala 'Thunder, para a música'. Versão visível na tela."
+ "sha256": "be6e9244f0ec0d94762923f4684bb6d0be3b005a6cf6c927f6b047ae09a3d77d",
+ "notas": "THUNDER 4.1.5: bandeja personalizada nos ícones ocultos: ícone próprio do núcleo vermelho, clique abre, clique direito abre o menu preto/vermelho com a foto dele, estado, parar a música, minha tela, configurações, atualizações e Fechar de verdade. Fechar a janela só minimiza e ele continua ouvindo."
 }
