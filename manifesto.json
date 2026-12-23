@@ -1,6 +1,6 @@
 {
- "versao": "4.2.1",
+ "versao": "4.2.2",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "107490ded1dd1b010433595b42aa40c29e502d9577078df5f46fb38da6944418",
- "notas": "THUNDER 4.2.1: tarefas no Windows de verdade, Sr. Oliveira -- abre qualquer programa instalado pelo nome, fecha programa, organiza seus arquivos mostrando o plano antes e so mexendo com o seu sim (da para desfazer), apagar so com confirmacao e vai para a Lixeira. Ele fica sempre vendo sua tela de forma local e leve e, quando voce pergunta o que esta na tela, analisa o conteudo visual na hora e responde falando. Memoria inteligente: lembra projetos, decisoes, nomes, preferencias e conversas anteriores, guardada so no seu PC. Olhos seguindo o mouse, rosto desenhado do zero, reconhecimento da sua voz e percepcao de tom iguais."
+ "sha256": "42bfef8e13d506d2a48dc114eba21d651b9cb0db6c8e03b70a6f0e09f6e86170",
+ "notas": "THUNDER 4.2.2: reconhecimento de voz removido, Sr. Oliveira, como o senhor mandou -- sem cadastro, sem guardar sua voz, sem segurar comando nenhum por voz. O cadastro antigo, se existir no seu PC, e apagado ao abrir. A percepcao de tom continua (grito, ironia, felicidade, cansaco), medida na hora e sem guardar nada. Todo o resto igual: tarefas no Windows com confirmacao, sempre vendo sua tela, memoria inteligente, olhos seguindo o mouse e o rosto desenhado."
 }
