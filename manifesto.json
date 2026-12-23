@@ -1,6 +1,6 @@
 {
- "versao": "4.6.1",
+ "versao": "4.6.2",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "fc3f1d5dda09a4b4492bd9edab6d621d0861068c5946d434f27bc6ce7f4f3fc6",
- "notas": "THUNDER 4.6.1, Sr. Oliveira: COSMOS leve igual o senhor pediu. 1) Mover a camera nao trava mais: eventos de mouse sao coalescidos, quadro limitado a ~29fps com a repintura medida de verdade, qualidade e resolucao mergulham durante o movimento e voltam ao parar. Comeca em 75% de resolucao. 2) Pilotar nao deixa a IA muda: voz e comandos continuam respondendo durante a pilotagem. 3) F11: COSMOS em tela cheia limpa, sem botoes de numeros; Esc so solta o cursor."
+ "sha256": "70c71eeef5e04e1474a86eb2e3a16692ffe717af710d0ebab57df466b044c1d2",
+ "notas": "THUNDER 4.6.2, Sr. Oliveira: corrigi a regressao da 4.6.1 (10 fps -> 1 fps, falha minha). O lag nao era poligono: era a thread que preaquece textura/sprite segurando o processador + repintura forcada a cada quadro. Agora ela cede a CPU, o quadro nunca bloqueia para medir, a janela fica cheia com resolucao interna 75% esticada (pixelado, como o senhor pediu), sem barras, os botoes numerados sumiram de vez e o HUD nao sobrepoe mais texto. F11 tela cheia limpa, Esc so solta o cursor."
 }
