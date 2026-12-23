@@ -1,6 +1,6 @@
 {
- "versao": "4.3.0",
+ "versao": "4.4.0",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "d40bd11bf62d06ed9d91015c75c556a47e5862cbaf94394624edfdc8ec48d10e",
- "notas": "THUNDER 4.3.0: LAUNCHER da Oliveira Industries + COSMOS, Sr. Oliveira. Ao abrir pelo atalho, a primeira tela e o launcher com todos os seus projetos -- busca, categorias, favoritos, recentes e paginacao, pronto para milhares de projetos (catalogo editavel launcher.json, sem recompilar). Selecionar THUNDER abre a ligacao com musica, cumprimento e escuta; selecionar COSMOS abre o explorador de planetas sozinho, em primeira pessoa de foguete: Sol, Mercurio, Venus, Terra, Lua, Marte, Jupiter com a Grande Mancha, Saturno com aneis, Urano e Netuno, desenhados por codigo com dados reais da NASA no painel. Fala 'me leva pra Marte' ou clica no destino. Reconhecimento de voz continua removido, como o senhor mandou."
+ "sha256": "e6c267986dbcacac1a83f8c975df0cf5188bdb327da560eda9ecfc143500ec2d",
+ "notas": "THUNDER 4.4.0: launcher limpo (SO THUNDER e COSMOS, como o senhor mandou -- os outros projetos foram deletados e o launcher.json e limpo sozinho, preservando o que o senhor adicionou) + COSMOS com a NAVE INTEIRA exploravel em primeira pessoa, Sr. Oliveira: cabine de comando com janela para o planeta, corredor, laboratorio, dormitorio, observatorio, sala de maquinas e eclusa. Clique na tela para travar o cursor, WASD anda, mouse olha, Shift corre, E interage, Esc solta o cursor, V alterna para a vista de fora. Da para andar pela nave durante a viagem entre planetas. Modelo feito no Blender e assado leve no motor proprio, otimizado para notebook fraco, sem alterar a resolucao."
 }
