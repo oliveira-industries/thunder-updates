@@ -1,6 +1,6 @@
 {
- "versao": "4.6.3",
+ "versao": "4.6.4",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "75de0f01922e20e36080647119f86ceeb59a93c355f2947b4c9d29d7678295e2",
- "notas": "THUNDER 4.6.3, Sr. Oliveira: COSMOS do jeito que o senhor mandou. Resolucao interna em 25% (tela cheia, pixelado), renderiza ao passar (so o que esta no campo de visao), sem teto de 29 fps -- quadro em 1 ms em movimento, mirando os 500 fps. Nada gera sprite/textura no meio do quadro e o trabalho de fundo pausa enquanto a camera se move: engasgo zero. F11 tela cheia limpa, Esc so solta o cursor."
+ "sha256": "13625310c16406c84deddcfaaf18fe44a985a79569042b2968c56f2341bed418",
+ "notas": "THUNDER 4.6.4, Sr. Oliveira: o senhor tinha razao. 1) O jogador nascia preso dentro da colisao do console da cabine -- por isso nem se mover se movia. Spawn novo ao lado do console e sair de colisao sempre pode. 2) Erro num quadro nao mata mais o jogo: o loop se reagenda sempre e loga. Foco de teclado garantido ao entrar, clicar e no F11. 3) COSMOS em foco = launcher e Thunder dormem: sem relogio, sem HUD do PC, sem vigia de tela, sem animacao competindo; so escuta minima se o senhor ativou o Thunder. Ao sair, tudo acorda."
 }
