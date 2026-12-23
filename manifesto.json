@@ -1,6 +1,6 @@
 {
- "versao": "4.2.2",
+ "versao": "4.3.0",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "42bfef8e13d506d2a48dc114eba21d651b9cb0db6c8e03b70a6f0e09f6e86170",
- "notas": "THUNDER 4.2.2: reconhecimento de voz removido, Sr. Oliveira, como o senhor mandou -- sem cadastro, sem guardar sua voz, sem segurar comando nenhum por voz. O cadastro antigo, se existir no seu PC, e apagado ao abrir. A percepcao de tom continua (grito, ironia, felicidade, cansaco), medida na hora e sem guardar nada. Todo o resto igual: tarefas no Windows com confirmacao, sempre vendo sua tela, memoria inteligente, olhos seguindo o mouse e o rosto desenhado."
+ "sha256": "d40bd11bf62d06ed9d91015c75c556a47e5862cbaf94394624edfdc8ec48d10e",
+ "notas": "THUNDER 4.3.0: LAUNCHER da Oliveira Industries + COSMOS, Sr. Oliveira. Ao abrir pelo atalho, a primeira tela e o launcher com todos os seus projetos -- busca, categorias, favoritos, recentes e paginacao, pronto para milhares de projetos (catalogo editavel launcher.json, sem recompilar). Selecionar THUNDER abre a ligacao com musica, cumprimento e escuta; selecionar COSMOS abre o explorador de planetas sozinho, em primeira pessoa de foguete: Sol, Mercurio, Venus, Terra, Lua, Marte, Jupiter com a Grande Mancha, Saturno com aneis, Urano e Netuno, desenhados por codigo com dados reais da NASA no painel. Fala 'me leva pra Marte' ou clica no destino. Reconhecimento de voz continua removido, como o senhor mandou."
 }
