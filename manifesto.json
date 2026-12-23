@@ -1,6 +1,6 @@
 {
- "versao": "4.1.1",
+ "versao": "4.1.2",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "20f98b5ace60fed44f2218fb754c366ce57f5e874bedd739eebe808d371be711",
- "notas": "THUNDER 4.1.1: voz alta de verdade, transcrição corrigida (dragão é dragão) e nunca mais trava calado. Canal de atualização ligado: daqui pra frente o launcher atualiza sozinho ao abrir."
+ "sha256": "10b0cae91fd1132178a3fafc78bc8de307fff75e55424c8f887fe420b2e1dc1d",
+ "notas": "THUNDER 4.1.2: tela de ligação sem chat e sem transcrição na tela, voz reforçada para você ouvir de verdade, Back in Black começando aos 5 segundos e mais baixa, instalador todo personalizado."
 }
