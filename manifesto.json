@@ -1,6 +1,6 @@
 {
- "versao": "4.1.2",
+ "versao": "4.1.3",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "10b0cae91fd1132178a3fafc78bc8de307fff75e55424c8f887fe420b2e1dc1d",
- "notas": "THUNDER 4.1.2: tela de ligação sem chat e sem transcrição na tela, voz reforçada para você ouvir de verdade, Back in Black começando aos 5 segundos e mais baixa, instalador todo personalizado."
+ "sha256": "2b9f99a3c96c94246214451cd533ba0b610f47b7e9bf13f732ea8fcbea67be13",
+ "notas": "THUNDER 4.1.3: voz da internet de verdade, alta, pelo mesmo caminho da música que você escuta. A voz do Windows virou só reserva offline."
 }
