@@ -1,6 +1,6 @@
 {
- "versao": "4.5.0",
+ "versao": "4.6.0",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "8e910a5409faa2b619e7b78db3c80ed2a7449d368ca9e9fadcf157d1812861ea",
- "notas": "THUNDER 4.5.0, Sr. Oliveira: 1) Cursor personalizado da Oliveira Industries no launcher (nucleo vermelho, hover aceso). 2) COSMOS com cursor travado igual FPS: some, trava no centro, Esc solta; mira central destaca objeto/console/planeta com nome e E/clique interage. 3) Resolucao liberada por voce neste jogo: render scale adaptativo (comeca 85%, desce se apertar, sobe se sobrar) para otimizar de verdade. 4) Pilotar a nave: P ou console da cabine, W acelera, S freia, A/D viram, Shift turbo, R/F sobem e descem. 5) Pousar nos planetas com L perto e devagar: superficie de Marte, Lua, Terra e os outros; gigante gasoso nao tem chao, mergulha nas nuvens com aviso honesto. L decola."
+ "sha256": "188849348202769c9d3eafbbd5f3076f8928601cbd61c0f1ec0a53db10e609eb",
+ "notas": "THUNDER 4.6.0, Sr. Oliveira: 1) Correcao do abre-e-fecha (o cursor personalizado podia derrubar o launcher; agora ele e testado antes e nenhum enfeite fecha o app). 2) Autenticacao facial estilo JARVIS: ao selecionar o THUNDER, escaneio seu rosto na camera Sony com HUD de escaneamento e so libero para o senhor. Cadastro guiado na primeira vez, tudo local neste PC, nada enviado para fora. Configuracoes: desligar, recadastrar ou apagar. Emergencia: segurar o botao 3s, nunca fica trancado fora. Limite reto: reconhecimento leve, nao e seguranca bancaria, foto pode enganar."
 }
