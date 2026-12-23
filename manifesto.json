@@ -1,6 +1,6 @@
 {
- "versao": "4.4.1",
+ "versao": "4.5.0",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "9a7425ab594c11da8b399915869c366165e559370d83b1f66c64f28bee68999f",
- "notas": "THUNDER 4.4.1, Sr. Oliveira: correcoes do seu teste. 1) So o THUNDER sobrepoe tudo -- launcher e COSMOS agora sao janelas normais do Windows, minimizam e vao para tras dos outros programas. 2) COSMOS otimizado de verdade: qualidade leve como padrao, teto de poligonos por quadro, qualidade que desce sozinha se o notebook apertar, quadro parado nao redesenha e o rosto do Thunder nao gasta CPU atras do painel. Resolucao intacta, nave inteira como antes."
+ "sha256": "8e910a5409faa2b619e7b78db3c80ed2a7449d368ca9e9fadcf157d1812861ea",
+ "notas": "THUNDER 4.5.0, Sr. Oliveira: 1) Cursor personalizado da Oliveira Industries no launcher (nucleo vermelho, hover aceso). 2) COSMOS com cursor travado igual FPS: some, trava no centro, Esc solta; mira central destaca objeto/console/planeta com nome e E/clique interage. 3) Resolucao liberada por voce neste jogo: render scale adaptativo (comeca 85%, desce se apertar, sobe se sobrar) para otimizar de verdade. 4) Pilotar a nave: P ou console da cabine, W acelera, S freia, A/D viram, Shift turbo, R/F sobem e descem. 5) Pousar nos planetas com L perto e devagar: superficie de Marte, Lua, Terra e os outros; gigante gasoso nao tem chao, mergulha nas nuvens com aviso honesto. L decola."
 }
