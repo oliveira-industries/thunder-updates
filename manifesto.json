@@ -1,6 +1,6 @@
 {
- "versao": "4.1.6",
+ "versao": "4.1.7",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "eadf178bde7f699b09a994ce241613392ae1b868e739dae7ede13344f541808f",
- "notas": "THUNDER 4.1.6: interface transparente flutuando sobre a sua área de trabalho (sem janela de prévia; ver a tela é só por voz), Back in Black para sozinha aos 30 segundos, sem o 'Entendi, Sr. Oliveira', respostas mais bem formuladas estilo mordomo, voz masculina grave Ricardo em português e ícone do núcleo vermelho na janela, barra de tarefas e Alt+Tab."
+ "sha256": "20e9f2e87fa8d7ac2f0a752ae3e892275adeb088227de5927e4d9cf4cbd14bfd",
+ "notas": "THUNDER 4.1.7: Paint maximizado para desenhar e desenho sintetico direto na janela do Paint, sem controlar o seu mouse. Parar para de verdade (voz, Esc ou botao Parar) e pedido novo durante tarefa interrompe o anterior, sem recusar. 'Escreve no teclado' digita o texto literal, nunca vira desenho; pedido ambiguo ele confirma antes de agir. E o Thunder ganhou um rosto: olhos e boca reagindo ao estado."
 }
