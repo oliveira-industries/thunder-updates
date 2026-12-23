@@ -1,6 +1,6 @@
 {
- "versao": "4.4.0",
+ "versao": "4.4.1",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "e6c267986dbcacac1a83f8c975df0cf5188bdb327da560eda9ecfc143500ec2d",
- "notas": "THUNDER 4.4.0: launcher limpo (SO THUNDER e COSMOS, como o senhor mandou -- os outros projetos foram deletados e o launcher.json e limpo sozinho, preservando o que o senhor adicionou) + COSMOS com a NAVE INTEIRA exploravel em primeira pessoa, Sr. Oliveira: cabine de comando com janela para o planeta, corredor, laboratorio, dormitorio, observatorio, sala de maquinas e eclusa. Clique na tela para travar o cursor, WASD anda, mouse olha, Shift corre, E interage, Esc solta o cursor, V alterna para a vista de fora. Da para andar pela nave durante a viagem entre planetas. Modelo feito no Blender e assado leve no motor proprio, otimizado para notebook fraco, sem alterar a resolucao."
+ "sha256": "9a7425ab594c11da8b399915869c366165e559370d83b1f66c64f28bee68999f",
+ "notas": "THUNDER 4.4.1, Sr. Oliveira: correcoes do seu teste. 1) So o THUNDER sobrepoe tudo -- launcher e COSMOS agora sao janelas normais do Windows, minimizam e vao para tras dos outros programas. 2) COSMOS otimizado de verdade: qualidade leve como padrao, teto de poligonos por quadro, qualidade que desce sozinha se o notebook apertar, quadro parado nao redesenha e o rosto do Thunder nao gasta CPU atras do painel. Resolucao intacta, nave inteira como antes."
 }
