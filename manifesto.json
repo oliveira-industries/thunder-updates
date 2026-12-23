@@ -1,6 +1,6 @@
 {
- "versao": "4.6.0",
+ "versao": "4.6.1",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "188849348202769c9d3eafbbd5f3076f8928601cbd61c0f1ec0a53db10e609eb",
- "notas": "THUNDER 4.6.0, Sr. Oliveira: 1) Correcao do abre-e-fecha (o cursor personalizado podia derrubar o launcher; agora ele e testado antes e nenhum enfeite fecha o app). 2) Autenticacao facial estilo JARVIS: ao selecionar o THUNDER, escaneio seu rosto na camera Sony com HUD de escaneamento e so libero para o senhor. Cadastro guiado na primeira vez, tudo local neste PC, nada enviado para fora. Configuracoes: desligar, recadastrar ou apagar. Emergencia: segurar o botao 3s, nunca fica trancado fora. Limite reto: reconhecimento leve, nao e seguranca bancaria, foto pode enganar."
+ "sha256": "fc3f1d5dda09a4b4492bd9edab6d621d0861068c5946d434f27bc6ce7f4f3fc6",
+ "notas": "THUNDER 4.6.1, Sr. Oliveira: COSMOS leve igual o senhor pediu. 1) Mover a camera nao trava mais: eventos de mouse sao coalescidos, quadro limitado a ~29fps com a repintura medida de verdade, qualidade e resolucao mergulham durante o movimento e voltam ao parar. Comeca em 75% de resolucao. 2) Pilotar nao deixa a IA muda: voz e comandos continuam respondendo durante a pilotagem. 3) F11: COSMOS em tela cheia limpa, sem botoes de numeros; Esc so solta o cursor."
 }
