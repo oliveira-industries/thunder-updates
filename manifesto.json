@@ -1,6 +1,6 @@
 {
- "versao": "4.6.4",
+ "versao": "4.6.5",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "13625310c16406c84deddcfaaf18fe44a985a79569042b2968c56f2341bed418",
- "notas": "THUNDER 4.6.4, Sr. Oliveira: o senhor tinha razao. 1) O jogador nascia preso dentro da colisao do console da cabine -- por isso nem se mover se movia. Spawn novo ao lado do console e sair de colisao sempre pode. 2) Erro num quadro nao mata mais o jogo: o loop se reagenda sempre e loga. Foco de teclado garantido ao entrar, clicar e no F11. 3) COSMOS em foco = launcher e Thunder dormem: sem relogio, sem HUD do PC, sem vigia de tela, sem animacao competindo; so escuta minima se o senhor ativou o Thunder. Ao sair, tudo acorda."
+ "sha256": "bbd1832dd48f77da0530ce609c7b3242e809b0ae8436c90044f25a448e7e37fa",
+ "notas": "THUNDER 4.6.5, Sr. Oliveira: o senhor tinha razao de novo. 1) Abrir pelo atalho cai DIRETO no launcher -- o Thunder nao abre antes nem fica em segundo plano; ele so nasce quando o senhor seleciona THUNDER. 2) Abrir o COSMOS finaliza o Thunder de verdade (sai da bandeja, microfone/voz/vigia mortos) e fecha o launcher mesmo: cada tela e um processo, nada em segundo plano competindo com o jogo. Sair do COSMOS reabre o launcher limpo. 3) Deletado tudo que era pre-renderizado: sem textura, sem sprite, sem cache, sem prefetch. Estrelas e planetas sao imagem chapada colada na janela com impressao de 3D, desenhada no quadro ao andar; pousado, a superficie e a cena caminhavel."
 }
