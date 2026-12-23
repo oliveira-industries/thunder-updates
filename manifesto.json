@@ -1,6 +1,6 @@
 {
- "versao": "4.1.8",
+ "versao": "4.1.9",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "7bd986aecd65e2870ce7d69c6a33b3c9f328e8057267cc141a5d9c9b7e22bcb1",
- "notas": "THUNDER 4.1.8: o rosto e o da sua referencia, Sr. Oliveira (mascara de metal, olhos vermelhos, aneis HUD), animado em camadas leves: olhos brilhando e piscando, aneis girando, queixo acendendo quando ele fala, parallax pelo cursor. Icone da bandeja e foto do menu sao esse rosto. E agora ele reconhece a SUA voz (cadastro guiado de 3 frases, impressao guardada so no seu PC) e percebe seu tom: gritando/bravo ele responde calmo e direto, feliz ele anima junto, ironia ele percebe. Comando sensivel de outra voz ele segura."
+ "sha256": "5319a3e706e69c373baf3702bc40ffeac4ba37b920c0dcfe57fc9caa71748c2d",
+ "notas": "THUNDER 4.1.9: o rosto agora e desenhado DO ZERO por codigo, Sr. Oliveira, tracado da sua referencia (mascara de metal escuro, placas angulares, olhos vermelhos inclinados, aneis HUD girando) -- nada de imagem copiada. E ele ABRE A BOCA: a mandibula articulada abre e fecha no ritmo da fala, fechada ouvindo, entreaberta pensando, relaxada na musica. Icone da bandeja, barra de tarefas e foto do menu sao esse mesmo rosto desenhado. Reconhecimento da sua voz e percepcao de tom continuam iguais."
 }
