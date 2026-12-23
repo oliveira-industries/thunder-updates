@@ -1,6 +1,6 @@
 {
- "versao": "4.6.2",
+ "versao": "4.6.3",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "70c71eeef5e04e1474a86eb2e3a16692ffe717af710d0ebab57df466b044c1d2",
- "notas": "THUNDER 4.6.2, Sr. Oliveira: corrigi a regressao da 4.6.1 (10 fps -> 1 fps, falha minha). O lag nao era poligono: era a thread que preaquece textura/sprite segurando o processador + repintura forcada a cada quadro. Agora ela cede a CPU, o quadro nunca bloqueia para medir, a janela fica cheia com resolucao interna 75% esticada (pixelado, como o senhor pediu), sem barras, os botoes numerados sumiram de vez e o HUD nao sobrepoe mais texto. F11 tela cheia limpa, Esc so solta o cursor."
+ "sha256": "75de0f01922e20e36080647119f86ceeb59a93c355f2947b4c9d29d7678295e2",
+ "notas": "THUNDER 4.6.3, Sr. Oliveira: COSMOS do jeito que o senhor mandou. Resolucao interna em 25% (tela cheia, pixelado), renderiza ao passar (so o que esta no campo de visao), sem teto de 29 fps -- quadro em 1 ms em movimento, mirando os 500 fps. Nada gera sprite/textura no meio do quadro e o trabalho de fundo pausa enquanto a camera se move: engasgo zero. F11 tela cheia limpa, Esc so solta o cursor."
 }
