@@ -1,6 +1,6 @@
 {
- "versao": "4.1.9",
+ "versao": "4.2.0",
  "pacote_url": "https://raw.githubusercontent.com/oliveira-industries/thunder-updates/main/pacote.b64",
- "sha256": "5319a3e706e69c373baf3702bc40ffeac4ba37b920c0dcfe57fc9caa71748c2d",
- "notas": "THUNDER 4.1.9: o rosto agora e desenhado DO ZERO por codigo, Sr. Oliveira, tracado da sua referencia (mascara de metal escuro, placas angulares, olhos vermelhos inclinados, aneis HUD girando) -- nada de imagem copiada. E ele ABRE A BOCA: a mandibula articulada abre e fecha no ritmo da fala, fechada ouvindo, entreaberta pensando, relaxada na musica. Icone da bandeja, barra de tarefas e foto do menu sao esse mesmo rosto desenhado. Reconhecimento da sua voz e percepcao de tom continuam iguais."
+ "sha256": "a532090ce660c805109dfd48088ad999db32544af2a60819c943b3658fd2483f",
+ "notas": "THUNDER 4.2.0: os olhos dele seguem o seu mouse, Sr. Oliveira, em qualquer lugar da tela -- ouvindo e falando ele acompanha atento, pensando desvia o olhar, na musica segue devagar e pausado nao segue. Cursor perto dele ou parado ha muito tempo, o olhar volta ao centro. E a musica para de verdade tambem da segunda vez: parar sempre forca o som e confere, sem dizer que ja estava parada com a musica tocando. Rosto desenhado do zero, boca que abre, reconhecimento da sua voz e percepcao de tom iguais."
 }
